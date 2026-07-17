@@ -5,23 +5,7 @@ Users can view jobs, search for jobs, filter by category, and post new jobs.
 
 **GitHub Repository:** [https://github.com/fathimarinshavp/Job-Board-Platform](https://github.com/fathimarinshavp/Job-Board-Platform)
 
----
 
-## Screenshots
-
-### Home Page
-![Home Page](./Screenshots/Home.png)
-
-### Job Listings
-![Job Listings](./Screenshots/Joblist.png)
-
-### Post a Job
-![Post a Job](./Screenshots/Postjob.png)
-
-### Footer
-![Footer](./Screenshots/Footer.png)
-
----
 
 ## What this project does
 
@@ -160,7 +144,7 @@ Displays the navigation bar, hero section, search bar, and featured jobs.
 
 Displays available jobs with category filtering.
 
-![Job Listings](./Screenshots/JobList.png)
+![Job Listings](./Screenshots/Joblist.png)
 
 ---
 
@@ -168,7 +152,7 @@ Displays available jobs with category filtering.
 
 Form used to submit a new job posting.
 
-![Post a Job](./Screenshots/PostJob.png)
+![Post a Job](./Screenshots/Postjob.png)
 
 ---
 
