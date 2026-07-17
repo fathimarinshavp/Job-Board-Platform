@@ -144,7 +144,7 @@ Displays the navigation bar, hero section, search bar, and featured jobs.
 
 Displays available jobs with category filtering.
 
-![Job Listings](./Screenshots/Joblist.png)
+![Job Listings](./Screenshots/JobList.png)
 
 ---
 
@@ -152,7 +152,7 @@ Displays available jobs with category filtering.
 
 Form used to submit a new job posting.
 
-![Post a Job](./Screenshots/Postjob.png)
+![Post a Job](./Screenshots/PostJob.png)
 
 ---
 
