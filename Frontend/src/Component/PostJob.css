@@ -1,0 +1,173 @@
+
+.post-sctn {
+  display: flex;
+  align-items: center;
+  padding: 1px 120px;
+  gap: 100px;
+  margin-top: 0;       
+  max-width: 1200px;   
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.post-img img {
+  max-width: 450px;
+  width: 100%;
+  height: auto;
+}
+
+.post-inpt {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column; 
+  gap: 12px;
+  padding: 8px 10px;
+  width: 100%;
+  
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-top: 26px; 
+}
+
+.field-label {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.required-star {
+  color: red;
+  margin-left: 3px;
+}
+
+.post-inpt input,
+.post-inpt select,
+.post-inpt textarea {
+  border-radius: 8px;
+  border: 1px solid rgb(122, 119, 119);
+  padding: 0 15px;
+  width: 100%;
+  height: 48px;
+  margin-top: 5px;
+}
+
+.post-inpt select {
+  color: rgb(143, 138, 138);
+  background-color: #fafafa; 
+}
+
+.post-inpt textarea {
+  height: 80px; 
+  padding-top: 10px;
+  resize: vertical;
+}
+
+
+.post-inpt input:focus,
+.post-inpt select:focus,
+.post-inpt textarea:focus {
+  outline: none;
+  border-color: #6C8FDA;
+  box-shadow: 0 0 0 3px rgba(108, 143, 218, 0.15);
+}
+
+.post-inpt button {
+  padding: 10px 80px;
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 8px;
+  border: none;
+  background: #6C8FDA;
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.post-inpt button:hover {
+  background: #5a7bc4;
+}
+
+.h2 {
+  color: rgb(102, 106, 110);
+  letter-spacing: 1px;
+  padding: 30px 170px;
+}
+
+
+@media (max-width: 1024px) {
+  .post-sctn {
+    padding: 20px 50px;
+    gap: 50px;
+  }
+
+  .post-img img {
+    max-width: 350px;
+  }
+
+  .h2 {
+    padding: 30px 50px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .post-sctn {
+    flex-direction: column;
+    padding: 20px;
+    gap: 30px;
+  }
+
+  .post-img img {
+    max-width: 300px;
+  }
+
+  .post-inpt {
+    width: 100%;
+    padding: 8px 0;
+  }
+
+  .post-inpt textarea {
+    height: 70px;
+  }
+
+  .h2 {
+    padding: 25px 20px;
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .post-sctn {
+    padding: 15px;
+    gap: 20px;
+  }
+
+  .post-img img {
+    max-width: 250px;
+  }
+
+  .post-inpt input,
+  .post-inpt select,
+  .post-inpt textarea {
+    height: 45px;
+    font-size: 14px;
+  }
+
+  .post-inpt textarea {
+    height: 60px;
+  }
+
+  .post-inpt button {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .h2 {
+    font-size: 20px;
+    padding: 20px 15px;
+  }
+}
