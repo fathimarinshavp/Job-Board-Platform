@@ -3,6 +3,8 @@
 A full-stack job board web application built using the MERN stack.
 Users can view jobs, search for jobs, filter by category, and post new jobs.
 
+**GitHub Repository:** [https://github.com/fathimarinshavp/Job-Board-Platform](https://github.com/fathimarinshavp/Job-Board-Platform)
+
 ---
 
 ## Screenshots
