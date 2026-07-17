@@ -10,16 +10,16 @@ Users can view jobs, search for jobs, filter by category, and post new jobs.
 ## Screenshots
 
 ### Home Page
-![Home Page](screenshots/Home.png)
+![Home Page](Screenshots/Home.png)
 
 ### Job Listings
-![Job Listings](screenshots/Joblist.png)
+![Job Listings](Screenshots/Joblist.png)
 
 ### Post a Job
-![Post a Job](screenshots/Postjob.png)
+![Post a Job](Screenshots/Postjob.png)
 
 ### Footer
-![Footer](screenshots/Footer.png)
+![Footer](Screenshots/Footer.png)
 
 ---
 
