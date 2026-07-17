@@ -1,0 +1,260 @@
+
+.jobs-container {
+    width: 90%;
+    margin: 10px auto;
+   
+}
+
+.jobs-container h2 {
+    font-size: 32px;
+    color: #222;
+    margin-bottom: 30px;
+}
+
+
+
+.category {
+    position: relative;
+    z-index: 2;
+    margin-top: -90px;       
+    margin-bottom: 40px;
+    background: #fff;
+    border-radius: 16px;
+
+    padding: 22px 30px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.category strong {
+    color: #7e7777;
+    white-space: nowrap;
+}
+
+.category button {
+    padding: 10px 22px;
+    border: 1px solid #d9d9d9;
+    background: #fff;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: .3s;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.category button:hover {
+    background: #6C8FDA;
+    color: #fff;
+}
+
+.category button.active {
+    background: #6C8FDA;
+    color: #fff;
+    border-color: #5b7cfa;
+}
+
+
+
+.job-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.job-card {
+    background: #fff;
+    border: 1px solid #ececec;
+    border-radius: 14px;
+    padding: 18px;
+    transition: .3s;
+}
+
+.job-card:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, .08);
+}
+
+.tag {
+    display: inline-block;
+    background: #eef2ff;
+    color: #4f46e5;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.job-card h3 {
+    font-size: 18px;
+    color: #222;
+    margin-bottom: 12px;
+}
+
+.job-card p {
+    color: #666;
+    font-size: 14px;
+    margin: 8px 0;
+    line-height: 1.5;
+}
+
+.job-card strong {
+    color: #333;
+}
+
+.apply-btn {
+    width: 100%;
+    margin-top: 18px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #6C8FDA;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+    transition: .3s;
+}
+
+.apply-btn:hover {
+    background: #3f5fe0;
+}
+
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.pagination button {
+    min-width: 42px;
+    height: 42px;
+    border: none;
+    background: white;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    color: #555;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s;
+}
+
+.pagination button:hover {
+    background: #6C8FDA;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(108, 141, 218, 0.4);
+}
+
+.pagination button:disabled {
+    background: #f0f0f0;
+    color: #bbb;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.pagination .active {
+    background: #6C8FDA;
+    color: white;
+    box-shadow: 0 6px 16px rgba(108, 141, 218, 0.4);
+}
+
+
+.pagination-dots {
+    color: #aaa;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 0 4px;
+    user-select: none;
+}
+
+
+@media (max-width: 1200px) {
+    .job-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .category {
+        margin-top: -70px;
+        padding: 18px 24px;
+        gap: 12px;
+    }
+}
+
+
+@media (max-width: 900px) {
+    .job-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .category {
+        margin-top: -50px;
+        padding: 16px 20px;
+        justify-content: center;
+    }
+}
+
+
+@media (max-width: 600px) {
+    .job-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .jobs-container h2 {
+        font-size: 26px;
+        text-align: center;
+    }
+
+    .category {
+        margin-top: 20px;             
+        width: 100%;
+        border-radius: 12px;
+        padding: 14px 16px;
+        gap: 10px;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        justify-content: flex-start;
+        scrollbar-width: none;
+    }
+
+    .category::-webkit-scrollbar {
+        display: none;
+    }
+
+    .category button {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+
+    .pagination {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .pagination button {
+        min-width: 38px;
+        height: 38px;
+    }
+}
+
+
+@media (max-width: 400px) {
+    .jobs-container {
+        width: 96%;
+    }
+
+    .category {
+        padding: 12px;
+    }
+
+    .job-card {
+        padding: 14px;
+    }
+}
