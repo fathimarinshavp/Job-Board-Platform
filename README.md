@@ -5,6 +5,22 @@ Users can view jobs, search for jobs, filter by category, and post new jobs.
 
 ---
 
+## Screenshots
+
+### Home Page
+![Home Page](screenshots/Home.png)
+
+### Job Listings
+![Job Listings](screenshots/Joblist.png)
+
+### Post a Job
+![Post a Job](screenshots/Postjob.png)
+
+### Footer
+![Footer](screenshots/Footer.png)
+
+---
+
 ## What this project does
 
 - Shows a list of job postings fetched from the backend

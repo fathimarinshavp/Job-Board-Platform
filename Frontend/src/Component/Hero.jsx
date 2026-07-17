@@ -33,7 +33,7 @@ function Hero({ setSearch, jobRef }) {
                             onChange={(e) => setInputValue(e.target.value)}
                         />
                        <button onClick={handleSearch} className="search-btn">
-                            Click
+                            Search Jobs
                         </button>
                     </div>
 
